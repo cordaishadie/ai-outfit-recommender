@@ -1,0 +1,6 @@
+item_id,item_name,item_type,color,style,occasion,season,weather,comfort_score,versatility_score,formality_score,description,recommendation_score
+29,Cream Tank Top,top,cream,minimal,brunch,spring,warm,9,7,4,"Cream Tank Top with a minimal style profile. Recommended for brunch, especially during spring in warm weather.",0.7625
+49,White Tailored Trousers,bottom,white,classy,brunch,spring,warm,8,8,8,"White Tailored Trousers with a classy style profile. Recommended for brunch, especially during spring in warm weather.",0.6224
+147,Gold Block Heels,shoes,gold,soft glam,date night,spring,warm,7,8,8,"Gold Block Heels with a soft glam style profile. Recommended for date night, especially during spring in warm weather.",0.5987
+53,Denim Jacket,outerwear,denim,streetwear,class,spring,warm,8,9,3,"Denim Jacket with a streetwear style profile. Recommended for class, especially during spring in warm weather.",0.4776
+32,Cream Mini Shoulder Bag,accessory,cream,soft glam,church,spring,warm,8,6,9,"Cream Mini Shoulder Bag with a soft glam style profile. Recommended for church, especially during spring in warm weather.",0.6569

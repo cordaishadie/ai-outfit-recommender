@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f2ef;
+    color: #2f2724;
+}
+
+.page {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+.hero {
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 40px;
+    margin-bottom: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: 0.8rem;
+    color: #8c5f52;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 3rem;
+    margin: 0 0 12px;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.05);
+}
+
+.preference-form {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+    align-items: end;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-weight: bold;
+}
+
+select,
+button {
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #d9c8c0;
+    font-size: 1rem;
+}
+
+button {
+    background: #2f2724;
+    color: white;
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+}
+
+.outfit-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+}
+
+.outfit-card {
+    background: #f7f2ef;
+    border-radius: 18px;
+    padding: 18px;
+}
+
+.item-type {
+    color: #8c5f52;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+}
+
+.score {
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 14px;
+    border-bottom: 1px solid #eadbd5;
+    text-align: left;
+}
+
+th {
+    color: #8c5f52;
+}
+
+@media (max-width: 900px) {
+    .preference-form,
+    .outfit-grid {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+}

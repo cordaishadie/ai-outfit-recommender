@@ -1,0 +1,26 @@
+item_id,item_name,item_type,color,style,occasion,season,weather,comfort_score,versatility_score,formality_score,description,recommendation_score
+150,Cream Structured Blazer,outerwear,cream,classy,work,fall,cool,9,10,6,"Cream Structured Blazer with a classy style profile. Recommended for work, especially during fall in cool weather.",0.7182
+177,Black Knit Sweater,top,black,classy,work,fall,cold,10,7,6,"Black Knit Sweater with a classy style profile. Recommended for work, especially during fall in cold weather.",0.7164
+180,Black Hoop Earrings,accessory,black,minimal,work,fall,cool,10,9,6,"Black Hoop Earrings with a minimal style profile. Recommended for work, especially during fall in cool weather.",0.7139
+64,Black Block Heels,shoes,black,business casual,work,fall,cool,6,9,6,"Black Block Heels with a business casual style profile. Recommended for work, especially during fall in cool weather.",0.7093
+1,Black Ankle Boots,shoes,black,classy,brunch,fall,cool,6,7,3,"Black Ankle Boots with a classy style profile. Recommended for brunch, especially during fall in cool weather.",0.681
+26,Pink Ankle Boots,shoes,pink,trendy,work,fall,cool,8,8,7,"Pink Ankle Boots with a trendy style profile. Recommended for work, especially during fall in cool weather.",0.6564
+156,Black Block Heels,shoes,black,classy,church,fall,cool,8,9,10,"Black Block Heels with a classy style profile. Recommended for church, especially during fall in cool weather.",0.6481
+176,Black Block Heels,shoes,black,classy,work,summer,warm,7,9,6,"Black Block Heels with a classy style profile. Recommended for work, especially during summer in warm weather.",0.6259
+4,Cream Tailored Trousers,bottom,cream,classy,work,fall,warm,7,9,8,"Cream Tailored Trousers with a classy style profile. Recommended for work, especially during fall in warm weather.",0.5791
+144,Black Graphic Tee,top,black,athleisure,class,fall,cool,6,8,8,"Black Graphic Tee with a athleisure style profile. Recommended for class, especially during fall in cool weather.",0.5421
+104,Gold Hoop Earrings,accessory,gold,soft glam,work,fall,cool,9,9,9,"Gold Hoop Earrings with a soft glam style profile. Recommended for work, especially during fall in cool weather.",0.5406
+97,Gray Silk Blouse,top,gray,business casual,work,fall,cool,8,9,10,"Gray Silk Blouse with a business casual style profile. Recommended for work, especially during fall in cool weather.",0.5055
+120,White Hoop Earrings,accessory,white,soft glam,work,fall,cool,5,8,7,"White Hoop Earrings with a soft glam style profile. Recommended for work, especially during fall in cool weather.",0.4976
+110,Navy Structured Blazer,outerwear,navy,business casual,work,winter,cool,8,7,6,"Navy Structured Blazer with a business casual style profile. Recommended for work, especially during winter in cool weather.",0.4948
+145,White Performance Leggings,bottom,white,minimal,errands,fall,cool,8,8,3,"White Performance Leggings with a minimal style profile. Recommended for errands, especially during fall in cool weather.",0.4912
+20,Cream Knit Sweater,top,cream,minimal,work,fall,cool,5,7,7,"Cream Knit Sweater with a minimal style profile. Recommended for work, especially during fall in cool weather.",0.4894
+90,Gold Midi Skirt,bottom,gold,classy,church,fall,hot,7,8,6,"Gold Midi Skirt with a classy style profile. Recommended for church, especially during fall in hot weather.",0.4891
+163,Gray Tailored Trousers,bottom,gray,business casual,brunch,fall,cool,7,9,4,"Gray Tailored Trousers with a business casual style profile. Recommended for brunch, especially during fall in cool weather.",0.4745
+70,Cream Silk Blouse,top,cream,soft glam,work,fall,cool,10,9,10,"Cream Silk Blouse with a soft glam style profile. Recommended for work, especially during fall in cool weather.",0.4583
+51,Brown Denim Jacket,outerwear,brown,minimal,brunch,fall,cool,8,10,5,"Brown Denim Jacket with a minimal style profile. Recommended for brunch, especially during fall in cool weather.",0.4544
+76,Black Denim Jacket,outerwear,black,trendy,brunch,fall,warm,9,6,3,"Black Denim Jacket with a trendy style profile. Recommended for brunch, especially during fall in warm weather.",0.4441
+139,Cream Structured Blazer,outerwear,cream,minimal,work,winter,cool,9,10,6,"Cream Structured Blazer with a minimal style profile. Recommended for work, especially during winter in cool weather.",0.436
+66,Brown Hoop Earrings,accessory,brown,classy,brunch,spring,cool,6,7,3,"Brown Hoop Earrings with a classy style profile. Recommended for brunch, especially during spring in cool weather.",0.4337
+126,Cream Wide-Leg Jeans,bottom,cream,minimal,brunch,fall,cool,6,9,3,"Cream Wide-Leg Jeans with a minimal style profile. Recommended for brunch, especially during fall in cool weather.",0.4299
+21,White Mini Shoulder Bag,accessory,white,classy,brunch,fall,hot,7,8,9,"White Mini Shoulder Bag with a classy style profile. Recommended for brunch, especially during fall in hot weather.",0.4041
